@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Bubble-sheet-Autograding
+out/
+data/generated/
+web/node_modules/
+web/dist/
+web/tsconfig.tsbuildinfo

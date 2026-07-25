@@ -334,7 +334,7 @@ def serve(
     """Run the HTTP API used by the web UI."""
     import uvicorn
 
-    uvicorn.run("service.app:app", host=host, port=port, reload=reload)
+    uvicorn.run("omr.service:app", host=host, port=port, reload=reload)
 
 
 if __name__ == "__main__":

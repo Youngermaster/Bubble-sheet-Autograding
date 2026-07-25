@@ -19,6 +19,7 @@ omr = "omr.cli:app"
 
 [dependency-groups]
 dev = [
+    "httpx2>=2.9.1",
     "pytest>=8.3",
     "ruff>=0.8",
 ]
@@ -42,5 +43,7 @@ target-version = "py311"
 select = ["E", "F", "I", "UP", "B"]
 
 [tool.ruff.lint.per-file-ignores]
-# Typer declares CLI options as call expressions in argument defaults by design.
+# Typer and FastAPI both declare parameters as call expressions in argument
+# defaults by design.
 "src/omr/cli.py" = ["B008"]
+"src/omr/service.py" = ["B008"]
