@@ -1,0 +1,120 @@
+{
+  "source": "assets/bubble-answer-sheet-v3-3.png",
+  "template": "bubble-answer-sheet-v3-2",
+  "alignment": {
+    "method": "homography",
+    "inliers": 642,
+    "matches": 1574,
+    "page_detected": true
+  },
+  "questions": [
+    {
+      "number": 1,
+      "expected": "A",
+      "marked": [
+        "C"
+      ],
+      "status": "incorrect",
+      "confidence": 0.6612244897959183,
+      "points": 0.0
+    },
+    {
+      "number": 2,
+      "expected": "B",
+      "marked": [
+        "B"
+      ],
+      "status": "correct",
+      "confidence": 0.7428571428571429,
+      "points": 1.0
+    },
+    {
+      "number": 3,
+      "expected": "C",
+      "marked": [
+        "D"
+      ],
+      "status": "incorrect",
+      "confidence": 0.6527196652719666,
+      "points": 0.0
+    },
+    {
+      "number": 4,
+      "expected": "D",
+      "marked": [
+        "E"
+      ],
+      "status": "incorrect",
+      "confidence": 0.6790123456790124,
+      "points": 0.0
+    },
+    {
+      "number": 5,
+      "expected": "E",
+      "marked": [
+        "E"
+      ],
+      "status": "correct",
+      "confidence": 0.6359832635983265,
+      "points": 1.0
+    },
+    {
+      "number": 6,
+      "expected": "A",
+      "marked": [
+        "B"
+      ],
+      "status": "incorrect",
+      "confidence": 0.7183673469387755,
+      "points": 0.0
+    },
+    {
+      "number": 7,
+      "expected": "B",
+      "marked": [
+        "C"
+      ],
+      "status": "incorrect",
+      "confidence": 0.6378600823045267,
+      "points": 0.0
+    },
+    {
+      "number": 8,
+      "expected": "C",
+      "marked": [
+        "A"
+      ],
+      "status": "incorrect",
+      "confidence": 0.6090534979423868,
+      "points": 0.0
+    },
+    {
+      "number": 9,
+      "expected": "D",
+      "marked": [
+        "E"
+      ],
+      "status": "incorrect",
+      "confidence": 0.653061224489796,
+      "points": 0.0
+    },
+    {
+      "number": 10,
+      "expected": "E",
+      "marked": [
+        "A"
+      ],
+      "status": "incorrect",
+      "confidence": 0.6557377049180327,
+      "points": 0.0
+    }
+  ],
+  "total": 10,
+  "correct": 2,
+  "incorrect": 8,
+  "blank": 0,
+  "multi": 0,
+  "points": 2.0,
+  "max_points": 10.0,
+  "percentage": 20.0
+}

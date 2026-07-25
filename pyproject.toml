@@ -1,0 +1,46 @@
+[project]
+name = "bubble-sheet-autograding"
+version = "0.1.0"
+description = "Optical mark recognition (OMR) autograder for bubble answer sheets"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "numpy>=2.0",
+    "opencv-python-headless>=4.10",
+    "pydantic>=2.9",
+    "python-multipart>=0.0.12",
+    "typer>=0.15",
+    "uvicorn>=0.32",
+]
+
+[project.scripts]
+omr = "omr.cli:app"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/omr"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# Typer declares CLI options as call expressions in argument defaults by design.
+"src/omr/cli.py" = ["B008"]
