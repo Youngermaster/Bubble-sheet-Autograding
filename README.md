@@ -70,12 +70,17 @@ The pieces, each in its own module under `src/omr/`:
 | `imaging.py` | Resample to the canonical frame — long side 2000 px, so bubbles become ~30 px |
 | `detect.py` | Find bubble-like blobs; ink is decided *relative to a local background*, which is what keeps the grey row bands out of the mask |
 | `grid.py` | Cluster blobs into rows → questions → column-blocks, then **fit a lattice per block and regenerate every position from it** |
+| `template.py` | Build, save, load and draw the template; the reference page travels with it |
 | `align.py` | Put a student sheet in the template's frame: ORB + RANSAC homography, falling back to ECC, then to rectification alone |
 | `score.py` | Measure each bubble against a ring of paper just outside it, and decide filled / blank / multi |
 | `grade.py` | Read the key, compare, apply the points policy |
 | `report.py` | Annotated PNG, JSON, CSV |
+| `models.py` | The pydantic types every stage passes around, and what gets serialised |
+| `synth.py` | Generate filled sheets with known ground truth, for the tests |
+| `cli.py`, `service.py` | The two shells around the library |
 
-Three decisions carry most of the weight.
+Three decisions carry most of the weight, plus one mechanism that makes them
+work on a photograph rather than a scan.
 
 ### The lattice is fitted, not detected
 
